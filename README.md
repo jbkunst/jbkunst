@@ -14,6 +14,11 @@ Data scientist and R developer based in Chile, focused on **credit risk, statist
 
 ## GitHub activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jbkunst/jbkunst/master/assets/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/jbkunst/jbkunst/master/assets/snake.svg" width="100%" alt="A snake eating squares from Joshua Kunst's GitHub contribution calendar.">
+</picture>
+
 <p align="center">
   <img
     src="https://streak-stats.demolab.com/?user=jbkunst&hide_border=true&disable_animations=true"
